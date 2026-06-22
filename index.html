@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PARK DONG GEUN | LUMENTA</title>
+
+<meta name="theme-color" content="#050505">
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+--bg:#050505;
+--card:#0d0d0d;
+--line:#232323;
+--silver1:#ffffff;
+--silver2:#d9d9d9;
+--silver3:#a6a6a6;
+--silver4:#7d7d7d;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+
+background:
+radial-gradient(circle at top,
+rgba(255,255,255,.06),
+transparent 35%),
+#050505;
+
+color:white;
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:30px;
+
+}
+
+.container{
+
+width:100%;
+max-width:460px;
+
+}
+
+.hero{
+
+text-align:center;
+
+}
+
+.logo{
+
+width:140px;
+height:140px;
+
+margin:0 auto 28px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+border-radius:32px;
+
+background:
+linear-gradient(
+145deg,
+rgba(255,255,255,.08),
+rgba(255,255,255,.02)
+);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+box-shadow:
+0 0 40px rgba(255,255,255,.03);
+
+}
+
+.logo svg{
+
+width:82px;
+height:82px;
+
+}
+
+.metal{
+
+fill:url(#silver);
+
+}
+
+.brand{
+
+font-size:48px;
+font-weight:800;
+letter-spacing:-2px;
+
+background:
+linear-gradient(
+180deg,
+#ffffff 0%,
+#e4e4e4 20%,
+#9c9c9c 50%,
+#ffffff 80%,
+#7d7d7d 100%
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+}
+
+.company{
+
+margin-top:4px;
+
+letter-spacing:10px;
+
+font-size:12px;
+
+color:#888;
+
+}
+
+.name{
+
+margin-top:50px;
+
+font-size:34px;
+font-weight:700;
+
+}
+
+.kor{
+
+margin-top:8px;
+
+font-size:22px;
+
+color:#c4c4c4;
+
+}
+
+.position{
+
+margin-top:14px;
+
+font-size:16px;
+
+color:#8f8f8f;
+
+}
+
+.divider{
+
+height:1px;
+
+background:
+linear-gradient(
+90deg,
+transparent,
+#5f5f5f,
+transparent
+);
+
+margin:40px 0;
+
+}
+
+.card{
+
+display:flex;
+align-items:center;
+
+gap:16px;
+
+padding:18px 20px;
+
+margin-bottom:14px;
+
+border-radius:22px;
+
+background:
+linear-gradient(
+180deg,
+rgba(255,255,255,.05),
+rgba(255,255,255,.02)
+);
+
+border:1px solid rgba(255,255,255,.08);
+
+text-decoration:none;
+
+color:white;
+
+transition:.25s;
+
+}
+
+.card:hover{
+
+transform:translateY(-3px);
+
+border-color:#7d7d7d;
+
+}
+
+.icon{
+
+font-size:24px;
+
+}
+
+.label{
+
+font-size:12px;
+
+letter-spacing:1px;
+
+color:#8f8f8f;
+
+text-transform:uppercase;
+
+}
+
+.value{
+
+font-size:16px;
+
+margin-top:4px;
+
+}
+
+.message{
+
+margin-top:45px;
+
+padding:28px;
+
+border-radius:24px;
+
+background:
+linear-gradient(
+180deg,
+rgba(255,255,255,.03),
+rgba(255,255,255,.01)
+);
+
+border:1px solid rgba(255,255,255,.05);
+
+text-align:center;
+
+}
+
+.message h3{
+
+font-size:18px;
+
+margin-bottom:12px;
+
+}
+
+.message p{
+
+line-height:1.8;
+
+color:#9a9a9a;
+
+font-size:14px;
+
+}
+
+.footer{
+
+margin-top:35px;
+
+text-align:center;
+
+font-size:12px;
+
+line-height:2;
+
+color:#6d6d6d;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<div class="logo">
+
+<svg viewBox="0 0 100 100">
+
+<defs>
+<linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ffffff"/>
+<stop offset="25%" stop-color="#d8d8d8"/>
+<stop offset="50%" stop-color="#8c8c8c"/>
+<stop offset="75%" stop-color="#f2f2f2"/>
+<stop offset="100%" stop-color="#7d7d7d"/>
+</linearGradient>
+</defs>
+
+<path class="metal"
+d="M18 80V20h12l20 30 20-30h12v60H70V42L50 70 30 42v38z"/>
+
+</svg>
+
+</div>
+
+<div class="brand">
+LUMENTA
+</div>
+
+<div class="company">
+COMPANY
+</div>
+
+<div class="name">
+PARK DONG GEUN
+</div>
+
+<div class="kor">
+박동근
+</div>
+
+<div class="position">
+CEO & Founder
+</div>
+
+</div>
+
+<div class="divider"></div>
+
+<a class="card" href="tel:+821089230392">
+<div class="icon">📞</div>
+<div>
+<div class="label">Direct Line</div>
+<div class="value">+82 10 8923 0392</div>
+</div>
+</a>
+
+<a class="card" href="mailto:ceo@lumenta.co.kr">
+<div class="icon">✉️</div>
+<div>
+<div class="label">Business Email</div>
+<div class="value">ceo@lumenta.co.kr</div>
+</div>
+</a>
+
+<a class="card" href="https://lumenta.co.kr" target="_blank">
+<div class="icon">🌐</div>
+<div>
+<div class="label">Official Website</div>
+<div class="value">lumenta.co.kr</div>
+</div>
+</a>
+
+<div class="message">
+
+<h3>
+Building Intelligent Solutions
+</h3>
+
+<p>
+Technology-driven solutions
+for modern digital businesses.
+</p>
+
+</div>
+
+<div class="footer">
+
+LUMENTA COMPANY<br>
+Seoul, Republic of Korea
+
+</div>
+
+</div>
+
+</body>
+</html>
